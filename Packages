@@ -1,0 +1,35 @@
+Package: schematron
+Version: 0.27.0
+Architecture: amd64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 3218
+Section: text
+Priority: optional
+Homepage: https://schematron-rust.github.io
+Filename: schematron_0.27.0_amd64.deb
+Size: 1134868
+MD5sum: 8dd3a625e0f608dee2a35b70f74cbf9b
+SHA1: 5dd2a94a0c09cfad89cd5b196cc5fa43e6b0583c
+SHA256: 3b3a9ab93223e3b1450b61bab3da6cf8bb7de376117a70dbd439fa7f7c4fa133
+SHA512: eb48060d00c6c6858577dc727dc52e16f4bd3baf20389a7b4a5c19a090d0164e43082aa49d4092005c47779499cd318f97ee0e1b7ee4f186a236b6d0aeba3cbe
+Description: validate XML against Schematron schemas
+ Validate XML documents against a Schematron schema, report the findings as
+ text, JSON or SVRL, and generate fake documents that satisfy the schema.
+
+Package: schematron
+Version: 0.27.0
+Architecture: arm64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 2657
+Section: text
+Priority: optional
+Homepage: https://schematron-rust.github.io
+Filename: schematron_0.27.0_arm64.deb
+Size: 962736
+MD5sum: d4f74129c9f6db7bbe07d8e2c2e32d64
+SHA1: 90020075754eaaeb13c398270c389290a6c562bb
+SHA256: 0e18040b9f5fe7eec2fdbe4198ca5a9d29c6eb00103acc2934e467dd48762485
+SHA512: 751fb179d6f46acd90136f2883d0c915f5d57bd4b9d8e43f1a2db30035014f93bd080bd250494a2b2a0dc41ed0c619041718cc057870cc87fd455fd05766f2a7
+Description: validate XML against Schematron schemas
+ Validate XML documents against a Schematron schema, report the findings as
+ text, JSON or SVRL, and generate fake documents that satisfy the schema.

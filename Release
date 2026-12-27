@@ -1,0 +1,15 @@
+Date: Sun, 27 Dec 2026 17:19:01 UTC
+Label: schematron
+Origin: schematron-rust
+MD5Sum:
+ f33c56c92bfbf2c1d5bd7df0a9ac8e50             1544 Packages
+ b110ee2d30532056fc004337ac1dbe29              726 Packages.gz
+SHA1:
+ d99b7049979bd39bd8a186e813ab44f67309e2f2             1544 Packages
+ d10cda8c02000e3337186f3925f17ce63f636293              726 Packages.gz
+SHA256:
+ f85fa26ed39fe38a185d451c2e2eb90456959b9ea99d6f54ead1f611a23d0370             1544 Packages
+ 39c02354bb51d238ae2f8fcd1c24c203adc686eccb47abd320e22947fb7b0551              726 Packages.gz
+SHA512:
+ 82e97e5a1df07681fe3b9195250bbe42a689a9e2b7c094d80ebca2e34832f409b822f6687737e691ba4e29768fa6693d7fcff37390c8a473a8abea9650c79d12             1544 Packages
+ fcc522dbe8ee930cf6389d4534f827b28cf5825080685a6f76802f613d09ba31c4450ddd4cc842fb382c6a5c44edd2b207817fbcd0503e1eb79fe147849edaed              726 Packages.gz

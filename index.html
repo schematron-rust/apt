@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>schematron APT repository</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 52rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+    pre { background: #1e1e1e; color: #f5f5f5; padding: 1rem; overflow-x: auto; border-radius: 6px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>schematron APT repository</h1>
+    <p>
+      Signed Debian and Ubuntu APT repository for <code>schematron</code>
+      (<code>amd64</code> and <code>arm64</code>, static musl builds).
+    </p>
+    <p>
+      Signing key: OpenPGP Ed25519 fingerprint
+      <code>82BF111F447042D14B08AF68D2724C1A0E3153FD</code>
+      (<a href="https://schematron-rust.github.io/apt/schematron.asc">schematron.asc</a>).
+    </p>
+    <h2>Install</h2>
+    <pre><code>sudo install -d -m 0755 /etc/apt/keyrings
+curl -fsSL https://schematron-rust.github.io/apt/schematron.asc | sudo tee /etc/apt/keyrings/schematron.asc &gt;/dev/null
+echo "deb [signed-by=/etc/apt/keyrings/schematron.asc] https://schematron-rust.github.io/apt ./" | sudo tee /etc/apt/sources.list.d/schematron.list &gt;/dev/null
+sudo chmod 0644 /etc/apt/keyrings/schematron.asc /etc/apt/sources.list.d/schematron.list
+sudo apt-get update &amp;&amp; sudo apt-get install schematron</code></pre>
+    <p>
+      <a href="https://schematron-rust.github.io/cli/#install">Command line install guide</a>
+      &middot;
+      <a href="https://github.com/schematron-rust/schematron-rust">Source repository</a>
+    </p>
+  </main>
+</body>
+</html>
