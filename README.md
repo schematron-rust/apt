@@ -1,6 +1,6 @@
 # schematron APT Repository
 
-Official Debian/Ubuntu APT repository for **schematron** (latest: `0.28.0`).
+Official Debian/Ubuntu APT repository for **schematron** (latest: `0.29.0`).
 
 ## Installation
 
@@ -26,4 +26,6 @@ sudo apt install schematron
 - [schematron_0.27.0_arm64.deb](https://schematron-rust.github.io/apt/schematron_0.27.0_arm64.deb)
 - [schematron_0.28.0_amd64.deb](https://schematron-rust.github.io/apt/schematron_0.28.0_amd64.deb)
 - [schematron_0.28.0_arm64.deb](https://schematron-rust.github.io/apt/schematron_0.28.0_arm64.deb)
+- [schematron_0.29.0_amd64.deb](https://schematron-rust.github.io/apt/schematron_0.29.0_amd64.deb)
+- [schematron_0.29.0_arm64.deb](https://schematron-rust.github.io/apt/schematron_0.29.0_arm64.deb)
 

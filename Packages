@@ -72,3 +72,37 @@ Description: The schematron command line tool: validate, lint and explain Schema
  findings as text, JSON or SVRL, lint schemas, and generate fake XML documents
  that satisfy a schema.
 
+Package: schematron
+Version: 0.29.0
+Architecture: amd64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 3290
+Filename: ./schematron_0.29.0_amd64.deb
+Size: 1157704
+MD5sum: 80574c0562b69fa65596b7d1e2270e49
+SHA1: 65f42feb74a117e197cce38abb2dec0a75b3db00
+SHA256: 22c6ab2456741731d360ed57c9e0578a91e285898524814f8bb826e0cc169cb7
+Section: text
+Priority: optional
+Homepage: https://schematron-rust.github.io
+Description: validate XML against Schematron schemas
+ Validate XML documents against a Schematron schema, report the findings as
+ text, JSON or SVRL, and generate fake documents that satisfy the schema.
+
+Package: schematron
+Version: 0.29.0
+Architecture: arm64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 2721
+Filename: ./schematron_0.29.0_arm64.deb
+Size: 984176
+MD5sum: 14d992d8b7ad014730665d8f95eff437
+SHA1: b88df50ea7705f6ad2b7ad124d9db62f8f145509
+SHA256: b496e8a8bcd792a82e9bd5a07ee6b574132149fc023bbba1e562ac42f574febd
+Section: text
+Priority: optional
+Homepage: https://schematron-rust.github.io
+Description: validate XML against Schematron schemas
+ Validate XML documents against a Schematron schema, report the findings as
+ text, JSON or SVRL, and generate fake documents that satisfy the schema.
+
