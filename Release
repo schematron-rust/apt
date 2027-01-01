@@ -1,8 +1,8 @@
 Label: schematron
 Origin: schematron-rust
-Date: Fri, 01 Jan 2027 15:40:37 +0000
+Date: Fri, 01 Jan 2027 17:58:29 +0000
 Architectures: amd64 arm64
 Components: main
 SHA256:
- 1868016b019938fa62589a30a7da697ade73133e7a6200cd58f903d11c817c6b 4109 Packages
- aff2e15b94b7b69c8e169759ecb31b041af3a018065e553fd3f13b4c998b9a45 1116 Packages.gz
+ b54416e0c7d6a7e118fad2b0010576fad127a66ddb53a3e47a344f86c2ae855f 5384 Packages
+ 470dfb4abdc61e0a625819ef995ed32b3e11c8239863057263d9b4c6eebe7ec5 1324 Packages.gz

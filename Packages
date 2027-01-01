@@ -106,3 +106,37 @@ Description: validate XML against Schematron schemas
  Validate XML documents against a Schematron schema, report the findings as
  text, JSON or SVRL, and generate fake documents that satisfy the schema.
 
+Package: schematron
+Version: 0.29.1
+Architecture: arm64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 2721
+Filename: ./schematron_0.29.1_arm64.deb
+Size: 984568
+MD5sum: d36f4f6c51d947784aa19533d50ffe96
+SHA1: 9d28607196def12c2f816f65f169f537067f36ee
+SHA256: 2a50d1d99359b9561469205a62a32faa9c4c2582bcab47b00b30e30a9b4c09fc
+Section: text
+Priority: optional
+Homepage: https://schematron-rust.github.io
+Description: validate XML against Schematron schemas
+ Validate XML documents against a Schematron schema, report the findings as
+ text, JSON or SVRL, and generate fake documents that satisfy the schema.
+
+Package: schematron
+Version: 0.29.1
+Architecture: amd64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 3290
+Filename: ./schematron_0.29.1_amd64.deb
+Size: 1158576
+MD5sum: 7e1e9082b717279a5053b15751b2af21
+SHA1: a7af039576988aa80415c840a1e82be7714968f0
+SHA256: b5042a008b2c324997d85926c98f26fa92f685ae92f770b1d4da2555664e2830
+Section: text
+Priority: optional
+Homepage: https://schematron-rust.github.io
+Description: validate XML against Schematron schemas
+ Validate XML documents against a Schematron schema, report the findings as
+ text, JSON or SVRL, and generate fake documents that satisfy the schema.
+
